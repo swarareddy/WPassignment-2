@@ -1,3 +1,4 @@
+<img width="1486" height="781" alt="image" src="https://github.com/user-attachments/assets/ef129868-9e8e-40c3-9d8d-96d5c4226f33" />
 # employee-management
 
 This template should help get you started developing with Vue 3 in Vite.
